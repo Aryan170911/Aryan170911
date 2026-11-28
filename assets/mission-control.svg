@@ -22,7 +22,7 @@
         <path d="M0 12 L12 0 M246 108 L258 96" stroke="#f47a1f" stroke-width="5"/>
         <circle cx="24" cy="25" r="5" fill="#f47a1f"/>
         <text x="39" y="31" class="label">PUBLIC MISSIONS</text>
-        <text x="22" y="77" class="value" fill="#111111">16</text>
+        <text x="22" y="77" class="value" fill="#111111">17</text>
       </g>
       <g transform="translate(328 98)">
         <rect width="258" height="108" rx="4" fill="#fffaf0" stroke="#111111" stroke-width="3"/>
@@ -36,7 +36,7 @@
         <path d="M0 12 L12 0 M246 108 L258 96" stroke="#f47a1f" stroke-width="5"/>
         <circle cx="24" cy="25" r="5" fill="#f47a1f"/>
         <text x="39" y="31" class="label">LATEST SCROLL</text>
-        <text x="22" y="77" class="value" fill="#111111">THE DENTIST</text>
+        <text x="22" y="77" class="value" fill="#111111">ARYAN170911.GITHUB</text>
       </g>
       <g transform="translate(900 98)">
         <rect width="258" height="108" rx="4" fill="#fffaf0" stroke="#111111" stroke-width="3"/>
