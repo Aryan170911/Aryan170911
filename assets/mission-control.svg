@@ -24,7 +24,7 @@
         <rect width="258" height="112" rx="18" fill="#0b1228" stroke="#22325e" />
         <circle cx="24" cy="25" r="5" fill="#22d3ee" />
         <text x="39" y="31" class="label">PUBLIC BUILDS</text>
-        <text x="22" y="75" class="value" fill="#22d3ee">16</text>
+        <text x="22" y="75" class="value" fill="#22d3ee">18</text>
       </g>
       <g transform="translate(328 92)">
         <rect width="258" height="112" rx="18" fill="#0b1228" stroke="#22325e" />
@@ -36,7 +36,7 @@
         <rect width="258" height="112" rx="18" fill="#0b1228" stroke="#22325e" />
         <circle cx="24" cy="25" r="5" fill="#60a5fa" />
         <text x="39" y="31" class="label">LATEST LAUNCH</text>
-        <text x="22" y="75" class="value" fill="#60a5fa">THE DENTIST</text>
+        <text x="22" y="75" class="value" fill="#60a5fa">MB BUILDING SYSTEM</text>
       </g>
       <g transform="translate(900 92)">
         <rect width="258" height="112" rx="18" fill="#0b1228" stroke="#22325e" />
